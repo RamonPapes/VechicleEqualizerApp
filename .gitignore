@@ -32,3 +32,5 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+app_logs.txt
